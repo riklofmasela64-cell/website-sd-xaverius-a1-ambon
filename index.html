@@ -8,7 +8,7 @@ a{text-decoration:none}
 .topbar{background:#000;color:#fff;font-size:13px;padding:8px 5%}
 .topbar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 .topbar b{color:#F2C94C}
-header{position:sticky;top:0;z-index:50;background:linear-gradient(90deg,#0A1931,#0F2A5A);color:#fff;display:flex;align-items:center;gap:14px;padding:10px 5%;box-shadow:0 4px 20px rgba(0,0,0,.25)}
+header{position:sticky;top:0;z-index:50;background:#0A1931;color:#fff;display:flex;align-items:center;gap:14px;padding:10px 5%;box-shadow:0 4px 20px rgba(0,0,0,.25)}
 header img{width:58px;height:58px;object-fit:contain;background:transparent}
 header h1{font-family:"Century Gothic",CenturyGothic,AppleGothic,sans-serif;font-size:20px;line-height:1.1;letter-spacing:.5px}
 header p{font-size:12px;color:#F2C94C;font-family:"Century Gothic",sans-serif}
@@ -23,16 +23,14 @@ section{padding:52px 0}
 h2{font-family:"Century Gothic",sans-serif;font-size:30px;color:#0A1931;margin-bottom:6px}
 h2 span{color:#C9A227}
 .sub{color:#555;margin-bottom:22px}
-/* Slider - Desain Pertama */
-.slider{position:relative;height:580px;overflow:hidden;background:#0A1931;color:#fff}
-.slide::after{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 85% 20%, rgba(212,175,55,.35), transparent 60%);}
-
+/* Slider */
+.slider{position:relative;height:520px;overflow:hidden;background:#0A1931;color:#fff}
 .slide{position:absolute;inset:0;display:none;padding:40px 5%;align-items:center}
 .slide.active{display:flex;animation:fade .8s ease}
 @keyframes fade{from{opacity:0;transform:scale(1.02)}to{opacity:1;transform:scale(1)}}
 .slide-inner{max-width:750px}
 .badge{background:#D4AF37;color:#0A1931;padding:6px 12px;border-radius:999px;font-weight:bold;font-size:12px;display:inline-block;margin-bottom:12px}
-.slide h3{font-family:"Century Gothic",sans-serif;font-size:52px;font-weight:900;letter-spacing:-.5px;line-height:1.05;margin-bottom:12px}
+.slide h3{font-family:"Century Gothic",sans-serif;font-size:44px;line-height:1.05;margin-bottom:12px}
 .slide p{font-size:17px;opacity:.92;margin-bottom:18px}
 .s1{background:linear-gradient(90deg,rgba(10,25,49,.95),rgba(10,25,49,.55)),linear-gradient(135deg,#0A1931,#1A4A8A,#D4AF37)}
 .s2{background:linear-gradient(90deg,rgba(10,25,49,.95),rgba(10,25,49,.5)),linear-gradient(135deg,#7A1F1F,#0A1931,#D4AF37)}
@@ -48,7 +46,7 @@ h2 span{color:#C9A227}
 .marquee span{display:inline-block;animation:mq 22s linear infinite}
 @keyframes mq{from{transform:translateX(100%)}to{transform:translateX(-100%)}}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{border:1px solid #eee;border-radius:20px;transition:.3s;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.06);background:#fff}
+.card{border:1px solid #eee;border-radius:18px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.06);background:#fff}
 .card .cover{height:170px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:bold;font-size:22px;text-align:center;padding:14px}
 .card .body{padding:16px}
 .card .body h4{color:#0A1931;margin-bottom:6px}
@@ -92,7 +90,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{border-bottom:1px solid #eee;padding:10px;text-align:left}
 .hidden{display:none}
 @media(max-width:820px){.grid{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.slide h3{font-size:30px}.slider{height:480px}nav{display:none}.foot{grid-template-columns:1fr}}
-.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(10,25,49,.15)} .btn:hover{filter:brightness(1.08)} h2{position:relative;padding-bottom:8px} h2::after{content:'';position:absolute;left:0;bottom:0;width:64px;height:4px;background:#D4AF37;border-radius:999px}</style></head>
+</style></head>
 <body>
 <div class="topbar"><span>📍 Ambon, Maluku | ✉️ sdxaveriusa068@gmail.com | ☎️ (0911) 000-000</span><span>Senin - Jumat <b>07.00 - 13.00 WIT</b></span></div>
 <header><img src="logo_transparan.png" alt="Logo SD Xaverius A1 Ambon" onerror="this.style.display='none'"><div><h1>SD XAVERIUS A1 AMBON</h1><p>Yayasan Pendidikan Katolik Keuskupan Amboina</p></div>
@@ -102,7 +100,7 @@ th,td{border-bottom:1px solid #eee;padding:10px;text-align:left}
 <div class="marquee"><span>📢 PPDB Tahun Ajaran Baru Telah Dibuka &nbsp;•&nbsp; Sanggar Sastra Tampil Baca Puisi di Gereja &nbsp;•&nbsp; Lomba Literasi Tingkat Kota Ambon &nbsp;•&nbsp; Mari Mendidik dengan Hati, Tumbuh dalam Iman & Ilmu &nbsp;•&nbsp;</span></div>
 
 <div class="slider" id="beranda">
-  <div class="slide s1 active"><div class="slide-inner"><span class="badge">✦ DESAIN PERTAMA • SANGGAR SASTRA</span><h3>Sanggar Sastra Tampil Baca Puisi di Gereja</h3><p>10 siswa SD Xaverius A1 Ambon menampilkan pembacaan puisi dalam ibadah Minggu di Gereja. Mendidik dengan hati, tumbuh dalam iman & ilmu.</p><button class="btn" onclick="goBerita()">Baca Selengkapnya →</button> <button class="btn btn-outline" style="background:#fff" onclick="goPPDB()">Daftar PPDB</button></div></div>
+  <div class="slide s1 active"><div class="slide-inner"><span class="badge">SANGGAR SASTRA • KEGIATAN</span><h3>Sanggar Sastra Tampil Baca Puisi di Gereja</h3><p>10 siswa SD Xaverius A1 Ambon menampilkan pembacaan puisi dalam ibadah Minggu di Gereja. Mendidik dengan hati, tumbuh dalam iman & ilmu.</p><button class="btn" onclick="goBerita()">Baca Selengkapnya →</button> <button class="btn btn-outline" style="background:#fff" onclick="goPPDB()">Daftar PPDB</button></div></div>
   <div class="slide s2"><div class="slide-inner"><span class="badge">LOMBA • PRESTASI</span><h3>Juara Lomba Literasi Kota Ambon</h3><p>Siswa kami meraih juara dalam lomba baca puisi dan bercerita. Literasi menjadi budaya di SD Xaverius A1 Ambon.</p><button class="btn" onclick="goBerita()">Lihat Prestasi →</button></div></div>
   <div class="slide s3"><div class="slide-inner"><span class="badge">PRAMUKA • KARAKTER</span><h3>Pramuka & Pendidikan Karakter</h3><p>Melalui Pramuka, anak belajar disiplin, mandiri, peduli sesama dan cinta tanah air Maluku.</p><button class="btn" onclick="goBerita()">Kegiatan Pramuka →</button></div></div>
   <div class="slide s4"><div class="slide-inner"><span class="badge">SENI • BUDAYA MALUKU</span><h3>Tari Tradisional Maluku</h3><p>Melestarikan budaya Maluku lewat tari tradisional, paduan suara, dan drum band anak.</p><button class="btn" onclick="goBerita()">Galeri Seni →</button></div></div>
