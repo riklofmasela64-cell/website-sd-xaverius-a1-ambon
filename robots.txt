@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://website-sd-xaverius-a1-ambon.vercel.app/sitemap.xml
